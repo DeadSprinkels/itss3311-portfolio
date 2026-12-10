@@ -1,0 +1,22 @@
+$ python hero_builder_part3.py
+All tests passed!
+Welcome to Hero Builder Part 3: Battle Report!
+No saved hero found. Using a guest hero.
+Guild records check complete.
+Enter hero level (1-20): 25
+Invalid level. Enter a whole number from 1 to 20.
+Enter hero level (1-20): 5
+Rounds fought (0 if the hero fled): -1
+Invalid rounds. Enter a whole number, 0 or more.
+Rounds fought (0 if the hero fled): 3
+Round 1: Sword deals 1 + 1 bonus = 2 damage!
+Round 2: Sword deals 6 + 1 bonus = 7 damage!
+Round 3: Sword deals 10 + 1 bonus = 11 damage!
+
+===== BATTLE REPORT =====
+Hero: Guest the Warrior
+Level: 5
+Rounds fought: 3
+Total damage: 20
+Average damage per round: 6.7
+=========================
