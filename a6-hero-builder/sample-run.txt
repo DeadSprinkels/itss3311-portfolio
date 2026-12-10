@@ -1,0 +1,13 @@
+$ python hero_builder_part2.py
+No saved hero found. Let's create one!
+Enter hero name: Zara7
+Invalid name -- letters and spaces only. Try again.
+Enter hero name: Zara
+Enter hero ID (3 letters + 3 digits, e.g. ZAR123): 12
+Invalid ID -- use 3 letters followed by 3 digits. Try again.
+Enter hero ID: ZAR123
+Enter guild email: bad
+Invalid email -- use something@something.something. Try again.
+Enter guild email: hero@example.com
+Zara the Warrior
+Hero saved!
