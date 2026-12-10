@@ -1,0 +1,7 @@
+$ python grade_book_lookup.py
+Enter a student's name: Maria
+Maria: [88, 92, 79]
+  Average: 86.33
+  Highest: 92
+  Scores above average: 2
+  Sorted (highest to lowest): [92, 88, 79]
